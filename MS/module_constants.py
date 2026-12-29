@@ -1,0 +1,10 @@
+acwr_lip_face_cm = 2400
+slot_team_lip_actor = 4776
+slot_team_lip_start = 4777
+slot_team_lip_cursor = 4778
+slot_team_lip_last = 4779
+slot_team_lip_layout = 4780
+slot_team_lip_duration = 4781
+slot_team_lip_shapes = 7100
+slot_team_lip_keys = 7300
+acwr_lip_key_scale = 256
